@@ -1,0 +1,25 @@
+# Event Contract Template
+
+- Event Name: <Domain.Entity.Action>
+- Schema Version: <semver>
+- Description:
+- Producer Service:
+- Consumers:
+- Envelope Fields:
+  - eventId (UUID)
+  - eventType (name above)
+  - schemaVersion
+  - occurredAt (RFC3339)
+  - tenantId
+  - correlationId
+  - causationId
+  - traceContext
+  - idempotencyKey
+  - ttl/expiration
+  - piiFlag
+- Payload Schema: (JSON Schema or AsyncAPI excerpt)
+- Delivery Semantics: (at-least-once, ordering guarantees, partitions/queues used)
+- Error Handling: (retries, backoff, DLQ)
+- Compatibility: (additive changes policy; breaking change procedure)
+- Observability: (metrics, log fields, trace attributes)
+- Security: (PII fields, encryption requirements, access control)
